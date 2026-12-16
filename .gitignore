@@ -1,0 +1,28 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.log
+*.pdb
+
+# Sensitive configuration files
+**/appsettings.Development.json
+**/secrets.json
+.env
+.env.*
+
+# User-specific files
+*.csproj.user
+*.sln.docstates
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Visual Studio cache
+.vscode/
+
+# Environment and local configuration
+appsettings.Local.json
